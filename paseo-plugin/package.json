@@ -1,0 +1,56 @@
+{
+  "name": "paseo-cage-bridge",
+  "description": "Claude Cage provider and Cage host plugin for Paseo MCP and CLI access.",
+  "version": "0.9.1",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "paseo-cage-bridge-mcp": "dist/server/mcp.js"
+  },
+  "files": [
+    "paseo-plugin.json",
+    "OVERVIEW.md",
+    "OVERVIEW.*.md",
+    "index.client.ts",
+    "index.client.tsx",
+    "index.server.ts",
+    "index.server.tsx",
+    "client/",
+    "server/",
+    "shared/",
+    "dist/",
+    "README.md",
+    "LICENSE",
+    "scripts/install-cage-plugin.mjs",
+    "scripts/build.mjs",
+    "tsconfig.json",
+    "tsconfig.build.json",
+    ".prettierrc.json",
+    ".prettierignore"
+  ],
+  "scripts": {
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "typecheck": "tsc --noEmit",
+    "build": "node scripts/build.mjs",
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "prepack": "npm run build"
+  },
+  "dependencies": {
+    "@getpaseo/plugin": "0.18.1",
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "zod": "4.4.3"
+  },
+  "devDependencies": {
+    "@tanstack/react-query": "^5.90.11",
+    "@types/node": "24.19.4",
+    "@types/react": "~19.2.0",
+    "prettier": "3.6.2",
+    "react": "19.1.0",
+    "react-native": "0.81.5",
+    "typescript": "^5.9.3"
+  }
+}

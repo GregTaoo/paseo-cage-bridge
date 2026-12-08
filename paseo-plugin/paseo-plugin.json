@@ -1,0 +1,13 @@
+{
+  "id": "cage-bridge",
+  "name": "Claude Cage",
+  "description": "Claude Cage sessions, quota and MCP forwarding, with a direct Paseo CLI bridge.",
+  "build": [
+    ["npm", "install", "--ignore-scripts", "--include=dev", "--no-audit", "--no-fund"],
+    ["npm", "run", "build"]
+  ],
+  "media": [],
+  "requirements": {
+    "paseo": ">=0.18.1"
+  }
+}

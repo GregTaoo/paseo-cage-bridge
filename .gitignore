@@ -1,0 +1,9 @@
+**/node_modules/
+paseo-plugin/dist/
+.local/
+verification.local.json
+*.tgz
+.env
+.env.*
+*.log
+.DS_Store
